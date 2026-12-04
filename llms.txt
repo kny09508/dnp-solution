@@ -14,6 +14,7 @@
 - 전화: 070-5015-2189 / 팩스: 031-983-7784
 - 이메일: dnps@st-group1.com
 - 웹사이트: https://dnp-solution.com/
+- 공식 네이버 블로그: https://blog.naver.com/dncs2022
 - 상담: 웹사이트의 견적 문의 양식으로 도면·사진·사양서를 첨부해 기술 상담과 견적을 요청할 수 있습니다.
 
 ## 사업 영역 (주요 페이지)
@@ -56,5 +57,6 @@
 ## Optional
 
 - [전체 상세 정보(llms-full.txt)](https://dnp-solution.com/llms-full.txt): 모든 사업 페이지와 회사소개서 내용을 정리한 상세 텍스트
+- [공식 네이버 블로그](https://blog.naver.com/dncs2022): 디앤피솔루션이 운영하는 공식 블로그
 - [사이트맵](https://dnp-solution.com/sitemap.xml)
-- English summary: DNP Solution Co., Ltd. (Bucheon, Gyeonggi-do, South Korea) is an industrial automation and instrumentation company providing PLC/HMI/SCADA control panel design and manufacturing, MES/QMS/ERP integration, retrofit of legacy control systems, OEM/ODM electronics (PCB and firmware), AI machine vision, industrial LED displays including patented explosion-proof (Ex d) displays, and marine/port systems such as Docking Aid Systems (DAS), Quick Release Hooks (QRH) and mooring load monitoring. Contact: +82-70-5015-2189, dnps@st-group1.com.
+- English summary: DNP Solution Co., Ltd. (Bucheon, Gyeonggi-do, South Korea) is an industrial automation and instrumentation company providing PLC/HMI/SCADA control panel design and manufacturing, MES/QMS/ERP integration, retrofit of legacy control systems, OEM/ODM electronics (PCB and firmware), AI machine vision, industrial LED displays including patented explosion-proof (Ex d) displays, and marine/port systems such as Docking Aid Systems (DAS), Quick Release Hooks (QRH) and mooring load monitoring. Contact: +82-70-5015-2189, dnps@st-group1.com. Official blog: https://blog.naver.com/dncs2022

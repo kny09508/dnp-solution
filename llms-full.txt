@@ -15,6 +15,7 @@
 - 대전 지사: 대전광역시 동구 우암로 277번길 50, 201호
 - 전화: 070-5015-2189 / 팩스: 031-983-7784 / 이메일: dnps@st-group1.com
 - 웹사이트: https://dnp-solution.com/
+- 공식 네이버 블로그: https://blog.naver.com/dncs2022
 
 ### 미션
 R&D 전문성과 현장 경험이 결합된 통합 제어 기술의 실현.
@@ -227,4 +228,5 @@ URL: https://dnp-solution.com/business-led.html
 ## 10. 문의 방법
 
 - 전화: 070-5015-2189 / 이메일: dnps@st-group1.com
+- 공식 네이버 블로그: https://blog.naver.com/dncs2022
 - 웹 문의: https://dnp-solution.com/ 의 견적 문의 양식(문의 분야: PLC 제어반, HMI 작화, 기존 설비 업그레이드, 시스템 연동, OEM·ODM, 모션제어, LED 전광판, AI 영상처리, 기타). 도면·사진·사양서 파일 첨부 가능. 담당 엔지니어가 검토 후 연락합니다.
